@@ -1,0 +1,24 @@
+{
+  "name": "puddle",
+  "version": "1.0.0-beta.1",
+  "description": "A small, beginner-friendly chiptune tracker inspired by LSDJ",
+  "private": true,
+  "license": "GPL-3.0-or-later",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/d3isui/puddle.git"
+  },
+  "scripts": {
+    "start": "electron desktop",
+    "test": "node test/engine_test.js && node test/flow_test.js && node test/lessons_test.js",
+    "test:packaged": "node test/electron_test.js",
+    "build": "./build.sh"
+  },
+  "devDependencies": {
+    "@electron/get": "^5.1.1",
+    "electron": "45.8.2",
+    "pe-library": "^2.0.1",
+    "playwright": "1.63.0",
+    "resedit": "^3.1.1"
+  }
+}

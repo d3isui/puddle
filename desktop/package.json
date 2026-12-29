@@ -1,0 +1,9 @@
+{
+  "name": "puddle",
+  "productName": "Puddle",
+  "version": "1.0.0-beta.1",
+  "description": "A small chiptune tracker for beginners",
+  "main": "main.js",
+  "private": true,
+  "license": "GPL-3.0-or-later"
+}
